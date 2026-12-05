@@ -1,5 +1,3 @@
-# Developer Runbook & Troubleshooting
-
 ## Prerequisites
 
 - **.NET 11 SDK** installed
