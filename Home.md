@@ -1,5 +1,3 @@
-*DocumentRAG Wiki
-
 **DocumentRAG** is a `.NET 11` Retrieval-Augmented Generation (RAG) backend built as a modular monolith with an asynchronous background ingestion pipeline. It accepts document uploads over HTTP, stores raw files on disk, publishes ingestion events via RabbitMQ, extracts and chunks text in a background worker, computes 768-dimensional vector embeddings via Ollama, and serves cosine-similarity vector searches via PostgreSQL with `pgvector`.
 
 ## Key Capabilities
