@@ -1,5 +1,3 @@
-# API Reference
-
 **Base URL** (local development): configured in `DocumentRAG.Api` `launchSettings.json`.
 
 ---
