@@ -1,4 +1,5 @@
 * [[Home]]
 * [[Architecture]]
 * [[API Reference|API-Reference]]
+* [[Angular]]
 * [[Runbook & Troubleshooting|Runbook]]
