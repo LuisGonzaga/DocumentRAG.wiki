@@ -54,4 +54,3 @@ Acts as the primary shell managing two tabs (`'questions' | 'sources'`):
 
 A self-contained standalone search component supporting configurable `topK` bounds (`1`–`50`), distance quality classification (`High`, `Moderate`, `Low` match thresholds), and score formatting helpers.
 
-```
