@@ -12,4 +12,5 @@
 
 * **[[Architecture]]:** Modular monolith layout, end-to-end data flow, domain entities, and the `DocumentStatus` ingestion state machine.
 * **[[API Reference|API-Reference]]:** Endpoint contracts, request/response payloads, and HTTP status codes for `DocumentsController` and `SearchController`.
+* **[[Angular]]:** Apliccation frontend.
 * **[[Runbook & Troubleshooting|Runbook]]:** Local configuration, EF Core migrations, service startup commands, xUnit testing, and common troubleshooting steps.
